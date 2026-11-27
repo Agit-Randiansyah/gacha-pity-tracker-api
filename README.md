@@ -70,4 +70,21 @@ src/
   "jumlahPity": 76,
   "statusBanner": "Win 50/50"
 }
+{
+  "namaGame": "Honkai: Star Rail",
+  "namaKarakter": "Firefly",
+  "rarity": 5,
+  "jumlahPity": 67,
+  "statusBanner": "Lose 50/50"
+}
+{
+  "namaGame": "Honkai: Star Rail",
+  "namaKarakter": "Robin",
+  "rarity": 5,
+  "jumlahPity": 77,
+  "statusBanner": "Guaranteed"
+}
 ```
+
+## Link Youtube
+https://www.youtube.com/watch?v=HELf3M629No
