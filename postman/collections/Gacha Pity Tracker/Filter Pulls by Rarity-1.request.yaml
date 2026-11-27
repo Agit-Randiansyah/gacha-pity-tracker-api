@@ -1,0 +1,8 @@
+$kind: http-request
+name: Filter Pulls by Rarity
+description: ""
+url: http://localhost:3000/api/pulls?rarity=5
+method: GET
+queryParams:
+  rarity: "5"
+order: 3000

@@ -1,0 +1,6 @@
+$kind: http-request
+name: Get Pull by ID
+description: ""
+url: http://localhost:3000/api/pulls/6b0933ed48c82d5ecdfc80b3
+method: GET
+order: 4000

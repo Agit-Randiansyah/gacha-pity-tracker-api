@@ -1,0 +1,20 @@
+$kind: http-request
+description: ""
+url: http://localhost:3000/api/pulls
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \  \"namaGame\": \"Honkai: Star Rail\",\r
+
+    \  \"namaKarakter\": \"Acheron\",\r
+
+    \  \"rarity\": 5,\r
+
+    \  \"jumlahPity\": 76,\r
+
+    \  \"statusBanner\": \"Win 50/50\"\r
+
+    }"
+order: 1000

@@ -1,0 +1,8 @@
+$kind: http-request
+description: ""
+url: http://localhost:3000/api/pulls/6b0933ed48c82d5ecdfc80b3
+method: PUT
+body:
+  type: json
+  content: "{\r\n  \"jumlahPity\": 80\r\n}"
+order: 5000
